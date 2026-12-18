@@ -55,8 +55,4 @@ Valid requests will be reviewed and acted on promptly.
 
 </details>
 
-Valid requests will be reviewed and acted on promptly.
 
-### Disclaimer
-
-This software is provided **"as is"**, without warranty of any kind. The developers are not liable for any misuse of the software or for any content that users reach through third-party providers. Use of Vega must follow all applicable local laws.
