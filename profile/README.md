@@ -4,7 +4,7 @@
 Vega is a **neutral, general-purpose media player and casting app**.
 Vega provides:
 - A media player for local and network playback
-- Import local media from the device or connect  to your WebDAV, Plex, NASA, or Jellyfin server
+- Import local media from the device or connect  to your WebDAV, Plex, NAS, or Jellyfin server
 - Casting to supported devices (e.g., Chromecast/DLNA)
 - Track, update and rate in Trakt, AniList or MyAnimeList
 - An **environment that runs user-generated scripts**, which users install and manage themselves
