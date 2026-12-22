@@ -43,7 +43,7 @@ Vega respects intellectual property rights. Vega does not host any content, so *
 
 If you believe material in an **official vega-org repository** infringes your copyright, please contact us at:
 
-📧 **i8man@proton.me**
+📧 **contact@vega-app.in**
 
 Please include:
 1. Identification of the copyrighted work
